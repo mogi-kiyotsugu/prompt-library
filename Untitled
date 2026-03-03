@@ -1,0 +1,15 @@
+# APIキーなどの機密情報
+.env
+secrets/
+# 個人メモ
+*.draft.md
+_private/
+# OS系
+.DS_Store
+Thumbs.db
+# エディタ系
+.vscode/
+.idea/
+*.swp
+*.swo
+EOF
